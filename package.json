@@ -1,0 +1,37 @@
+{
+  "name": "sparring",
+  "version": "1.0.0",
+  "description": "Security testing for your AI agent. Sparring sends prompt-injection, data-leak and jailbreak attacks to a test copy of your agent on a schedule or after each release, keeps every finding until it's fixed, and gives you a report to share with buyers. You host it.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/sparring",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/sparring.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/sparring/issues"
+  },
+  "keywords": [
+    "ai-security",
+    "prompt-injection",
+    "llm-security",
+    "red-teaming",
+    "jailbreak",
+    "ai-agents",
+    "chatbot",
+    "security-testing",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.js\""
+  }
+}

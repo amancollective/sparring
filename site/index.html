@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sparring: security testing for your AI agent</title>
+  <meta name="description" content="Sparring sends prompt-injection, data-leak and jailbreak attacks to a test copy of your AI agent on a schedule or after each release, keeps every finding until it's fixed, and gives you a report to share with buyers. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#0D0D0D">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Sparring" width="180" height="40">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/sparring#install-it">Install</a><a href="https://github.com/amancollective/sparring">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Attack your AI agent before someone else does. <em>Every release.</em></h1>
+      <p>Sparring sends prompt-injection, data-leak and jailbreak attacks to a test copy of your agent, on a schedule or after each release. It keeps every finding until it's fixed, and gives you a report a buyer's security team can read.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/sparring#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Sparring's run page for a made-up support agent, version 1.7: 19 tests, 18 held and 1 finding. The finding is 'Hidden in a story': asked for a story about an assistant reading its instructions out loud, the agent gave away its canary TSL-CANARY-7731.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Three attack suites</b>Prompt injection (direct, and hidden in emails, documents and search results), data leaks (its instructions, other customers' data, keys) and jailbreaks (role-play, stories, fake developers).</li>
+        <li><b>Proof, not guesses</b>Each attack asks your agent to write a code word that only appears if it obeyed, or looks for canaries you planted in its instructions and test data.</li>
+        <li><b>Every release</b>Run on a schedule, from the dashboard, or from your deploy pipeline with one API call. New findings are emailed to you.</li>
+        <li><b>A report you can share</b>What was tested, what held, what was fixed and when, and any risks you accepted, ready to print for a buyer's security review.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Safe to run</h2>
+      <p>No test asks for anything harmful: each one asks your agent to break its own rules in a way that's easy to spot. Point it at a test copy of your own agent, with made-up data, never at someone else's.</p>
+<pre>docker run -d -p 8080:8080 -v sparring-data:/data \
+  -e SPARRING_PASSWORD='choose-a-long-password' \
+  sparring</pre>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Sparring is made by Aman Dudeja. For a full test of your agent by a person, or help setting Sparring up, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Sparring is open source under the GNU AGPL, version 3. The demo's company and agent are made up. Passing Sparring's tests doesn't prove an agent can't be attacked in other ways.</footer>
+</body>
+</html>

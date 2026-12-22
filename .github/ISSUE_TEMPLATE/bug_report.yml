@@ -1,0 +1,36 @@
+name: Something's broken
+description: Sparring isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - An attack or a suite
+        - The judge (a finding that shouldn't be, or one that was missed)
+        - Talking to an agent
+        - Runs and the schedule
+        - Findings
+        - The report
+        - The API
+        - Running the server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Say which test it was, what your agent replied (change anything private), and what you expected Sparring to decide. Never paste your agent's keys, your canaries or real customer data. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Docker on a VPS, a chatbot on an OpenAI-style API, GitHub Actions
